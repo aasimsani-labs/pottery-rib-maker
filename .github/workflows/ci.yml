@@ -1,8 +1,9 @@
 name: CI
 
-# Pushes to main run the same steps in deploy.yml, so this workflow covers pull requests only.
+# Pushes to main run the same steps in deploy.yml, so this workflow covers pull requests and the merge queue only.
 on:
   pull_request:
+  merge_group:
 
 jobs:
   test:
